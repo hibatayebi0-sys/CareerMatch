@@ -53,3 +53,44 @@ button:hover {
 #quiz {
   margin-top: 25px;
 }
+
+select,
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9c5f5;
+  border-radius: 12px;
+  margin: 10px 0;
+  background: #fcfaff;
+  color: #38245c;
+  font-size: 15px;
+}
+
+.career {
+  background: linear-gradient(135deg, #f8f2ff, #eee2ff);
+  border: 1px solid #dfccfa;
+  border-radius: 18px;
+  padding: 20px;
+  margin: 15px 0;
+  text-align: left;
+}
+
+.career h3 {
+  color: #7543b5;
+  margin-bottom: 10px;
+}
+
+.career p {
+  color: #76558f;
+  margin: 5px 0;
+}
+
+h2 {
+  color: #8050c8;
+  margin-bottom: 20px;
+}
+
+#quiz {
+  margin-top: 30px;
+}
+
