@@ -1,0 +1,39 @@
+
+[
+  {
+    "name": "Data Analyst",
+    "personality": ["INTJ", "INTP", "ISTJ"],
+    "subjects": ["Mathématiques", "Informatique"],
+    "hobbies": ["Résolution de problèmes", "Technologie"]
+  },
+  {
+    "name": "Psychologue",
+    "personality": ["INFJ", "ENFJ", "INFP"],
+    "subjects": ["Psychologie", "Biologie"],
+    "hobbies": ["Lecture", "Écoute", "Aide aux autres"]
+  },
+  {
+    "name": "Designer graphique",
+    "personality": ["ISFP", "INFP", "ENFP"],
+    "subjects": ["Arts", "Informatique"],
+    "hobbies": ["Dessin", "Photographie"]
+  },
+  {
+    "name": "Développeur informatique",
+    "personality": ["INTJ", "INTP", "ISTP"],
+    "subjects": ["Informatique", "Mathématiques"],
+    "hobbies": ["Technologie", "Programmation"]
+  },
+  {
+    "name": "Photographe",
+    "personality": ["ISFP", "ESFP", "INFP"],
+    "subjects": ["Arts"],
+    "hobbies": ["Photographie", "Voyage"]
+  },
+  {
+    "name": "Enseignant",
+    "personality": ["ENFJ", "ESFJ", "INFJ"],
+    "subjects": ["Langues", "Littérature"],
+    "hobbies": ["Lecture", "Communication"]
+  }
+]
